@@ -18,7 +18,3 @@ I am pursuing a PhD in Machine Learning while working as a Teaching and Research
 **Languages:** Python, JavaScript, SQL, Bash  
 **Development:** React, PostgreSQL, Git, Docker, Linux  
 **Cloud:** AWS, OCI
-
-### Contact
-
-[rishpraveen.me](https://rishpraveen.me/) · [GitHub](https://github.com/Rishpraveen)
