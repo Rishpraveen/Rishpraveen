@@ -1,51 +1,24 @@
-# Hi, I'm a Developer
+# Rishpraveen
 
-Full-stack builder. AI/ML enthusiast. Linux native.
+**Teaching and Research Assistant · PhD Student in Machine Learning**
 
----
+I am pursuing a PhD in Machine Learning while working as a Teaching and Research Assistant. I also build full-stack and applied AI software, with projects in natural language processing and large language models.
 
-## Quick Facts
+### Selected Projects
 
-- **Built on Fedora** | Hyprland/KDE Plasma | Terminal is my happy place
-- **Python** → **React** → **PostgreSQL** | The full-stack speedrun
-- **AI/ML** | **Cloud** (AWS, OCI) | **DevOps** in my spare time (who has spare time?)
-- **Shipped 7+ projects** | Still learning. Always.
+| Project | Description |
+| :-- | :-- |
+| [Telugu Sentiment Analysis](https://github.com/Rishpraveen/Telugu_youtube_sentiment_analysis) | Sentiment analysis of Telugu and Telugu-English YouTube comments with Llama 3.2 |
+| [Tamil-English Sentiment Analysis](https://github.com/Rishpraveen/Tamil-English-Sentiment-Analysis-using-Llama-3-Zero-Shot-) | Sentiment analysis of Tamil and code-mixed YouTube comments with Llama 3.2 |
+| [YouTube Context Analyzer](https://github.com/Rishpraveen/Youtube_Context_Analysis_using_API) | Chrome extension for transcript-based Q&A and comment analysis |
+| [Conversational Sales Insights](https://github.com/Rishpraveen/LLM-Powered-Sales-Insights-and-Visualization-Toolkit) | Natural language queries over e-commerce data, with generated SQL and charts |
 
----
+### Technical Skills
 
-## Why Fedora?
+**Languages:** Python, JavaScript, SQL, Bash  
+**Development:** React, PostgreSQL, Git, Docker, Linux  
+**Cloud:** AWS, OCI
 
-Because bleeding-edge distros keep you sharp. Docker containers run faster when your OS is also powered by caffeine and questionable life choices.
+### Contact
 
-**Setup**: Hyprland (tiling wm) + KDE Plasma + VS Code + enough CLI tools to confuse my terminal.
-
----
-
-## What I Do
-
-Build full-stack applications. Train ML models. fight with the rubber duck. Optimize workflows. Break things. Fix things. Repeat.
-
----
-
-## Currently
-
-- Building AI-powered apps with generative models
-- Chasing cloud certifications (OCI, AWS)
-- Contributing to open-source when motivation strikes
-- Debugging why  DSA still makes me uncomfortable
-
----
-
-## Let's Talk
-
-Open to roles in **full-stack development**, **ML engineering**, **data science**.
-
-```
-Python • JavaScript • SQL • Bash
-Git • Docker • Linux (Fedora) • PostgreSQL
-```
-
----
-
-**"FOSS around and find out"**
-                          - Rishpraveen
+[rishpraveen.me](https://rishpraveen.me/) · [GitHub](https://github.com/Rishpraveen)
